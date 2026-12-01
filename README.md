@@ -49,9 +49,11 @@ I am particularly interested in applied machine learning, efficient inference, s
 
 [Browse my LeetCode solutions on GitHub](https://github.com/rubenmartins10/LeetCode-Problems).
 
-<!-- Live LeetCode card: replace LEETCODE_USERNAME with the confirmed public LeetCode username, then uncomment:
-[![LeetCode statistics and 52-week activity](https://leetcard.jacoblin.cool/LEETCODE_USERNAME?theme=dark&ext=heatmap&font=Inter)](https://leetcode.com/u/LEETCODE_USERNAME/)
--->
+<p align="center">
+  <a href="https://leetcode.com/u/rubenmartins10/">
+    <img src="https://leetcard.jacoblin.cool/rubenmartins10?theme=dark&ext=heatmap&font=Inter" alt="LeetCode statistics and submission activity" />
+  </a>
+</p>
 
 ## Education & continuous learning
 
