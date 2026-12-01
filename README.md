@@ -8,6 +8,12 @@
 
 </div>
 
+<div align="center">
+
+[About](#01--about) · [Research](#02--research-in-progress) · [Projects](#03--selected-work) · [Toolkit](#04--technical-toolkit) · [Activity](#05--engineering-activity) · [Education](#06--education--research-direction)
+
+</div>
+
 ## 01 / About
 
 Computer Engineering graduate based in Porto, Portugal, with professional experience building production software and machine learning systems. I work across embedded AI, deep learning, full-stack engineering and scalable application architecture.
@@ -36,7 +42,39 @@ Studying probability, time series, optimisation and systematic investment resear
 </td></tr>
 </table>
 
-## 02 / Selected work
+## 02 / Research in progress
+
+<table>
+<tr><td width="50%" valign="top">
+
+![Research](https://img.shields.io/badge/01_CONTINUAL_LEARNING-172638?style=flat-square&color=172638)
+
+### Architecture, Quantization, and Trainable Parameter Selection in Memory-Constrained Continual Learning: A Comparative Study
+
+Investigating how neural architectures, quantization and trainable parameter selection interact under strict memory constraints.
+
+**Focus:** continual learning · memory efficiency · quantization
+
+*Manuscript in development — working title.*
+
+</td><td width="50%" valign="top">
+
+![Research](https://img.shields.io/badge/02_EDGE_AI-172638?style=flat-square&color=172638)
+
+### Benchmarking Quantized Neural Networks for Acoustic Event Detection on Resource-Constrained Microcontrollers
+
+Experimental research direction exploring accuracy, latency and memory trade-offs for acoustic event detection on embedded hardware.
+
+**Focus:** TinyML · acoustic ML · efficient inference
+
+*Planned study — provisional title.*
+
+</td></tr>
+</table>
+
+> Research in progress; neither entry is presented as a published or peer-reviewed paper.
+
+## 03 / Selected work
 
 <table>
 <tr><td width="50%" valign="top">
@@ -89,7 +127,7 @@ A collection of algorithmic and SQL solutions, with a focus on problem solving a
 
 [Personal portfolio repository](https://github.com/rubenmartins10/Website-Portfolio)
 
-## 03 / Technical toolkit
+## 04 / Technical toolkit
 
 <div align="center">
 
@@ -109,12 +147,19 @@ Keras · NumPy · pandas · LangChain · SQL
 
 </div>
 
-## 04 / Engineering activity
+## 05 / Engineering activity
 
 <div align="center">
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rubenmartins10&theme=github_dark" width="100%" alt="GitHub contribution history" />
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rubenmartins10&theme=github_dark" width="48%" alt="Repository languages" />
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rubenmartins10&theme=github_dark" width="48%" alt="Commit languages" />
+</div>
+
+### Contribution rhythm
+
+<div align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rubenmartins10&theme=github_dark" width="48%" alt="GitHub statistics" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=rubenmartins10&theme=github_dark&utcOffset=0" width="48%" alt="Commit activity by hour (UTC)" />
 </div>
 
 ### Algorithmic problem solving
@@ -125,7 +170,7 @@ Keras · NumPy · pandas · LangChain · SQL
 </a>
 </div>
 
-## 05 / Education & research direction
+## 06 / Education & research direction
 
 **BSc in Computer Engineering** — Universidade Lusófona, Porto, Portugal.
 
