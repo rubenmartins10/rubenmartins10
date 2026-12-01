@@ -1,63 +1,135 @@
-# Rúben Martins
+<div align="center">
 
-**AI Engineer · Software Engineer · Aspiring Quantitative Researcher**
+<img src="./assets/profile-hero.svg" width="100%" alt="Rúben Martins — AI and Software Engineer" />
 
-Computer Engineering graduate based in Porto, Portugal, with professional experience building production software and machine learning systems. My work spans embedded AI, deep learning, full-stack engineering and scalable application architecture.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-172638?style=for-the-badge&logo=linkedin&logoColor=61D6C6)](https://www.linkedin.com/in/ruben-martins10/)
+[![Email](https://img.shields.io/badge/Email-172638?style=for-the-badge&logo=gmail&logoColor=61D6C6)](mailto:rubendavidsilvamartins@gmail.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode-172638?style=for-the-badge&logo=leetcode&logoColor=61D6C6)](https://leetcode.com/u/rubenmartins10/)
 
-I am particularly interested in applied machine learning, efficient inference, statistical modelling and computational finance, with a growing focus on quantitative research.
+</div>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ruben-martins10/)
-[![Email](https://img.shields.io/badge/Email-333333?style=flat-square&logo=gmail&logoColor=white)](mailto:rubendavidsilvamartins@gmail.com)
+## 01 / About
 
-## Engineering & research interests
+Computer Engineering graduate based in Porto, Portugal, with professional experience building production software and machine learning systems. I work across embedded AI, deep learning, full-stack engineering and scalable application architecture.
 
-- **Applied AI & ML:** audio classification, deep learning, model evaluation and edge inference.
-- **Software engineering:** production SaaS, APIs, distributed systems and database architecture.
-- **Quantitative research:** probability, statistics, time series, optimisation and systematic investment research — areas of ongoing study.
-- **Algorithms:** data structures, problem solving and computational complexity.
+My growing research interests lie at the intersection of **machine learning, statistical modelling and computational finance**.
 
-## Selected projects
+<table>
+<tr><td width="33%" valign="top">
 
-| Project | Description |
-| --- | --- |
-| [Audio Genre Classifier](https://github.com/rubenmartins10/savearth-audio-classifier) | CNN-based audio classification using mel-spectrograms across ten genres. Reported accuracy: 95.82%; macro F1: 0.958. |
-| [Incorrupt](https://github.com/rubenmartins10/Incorrupt) | Distributed digital chain-of-custody system with SHA-256 hashing, independent audit nodes and quorum-based validation. |
-| MeClinic | Production clinical management SaaS covering scheduling, inventory, billing and patient management. Private source code. |
-| [LeetCode Solutions](https://github.com/rubenmartins10/LeetCode-Problems) | Algorithmic and SQL problem-solving practice, synchronised using LeetHub. |
-| [Personal Portfolio](https://github.com/rubenmartins10/Website-Portfolio) | Personal website built with Next.js, TypeScript and Supabase. |
+**01 — Applied AI**
 
-## Technical toolkit
+Audio classification, deep learning, model evaluation and efficient edge inference.
 
-| Domain | Technologies |
-| --- | --- |
-| Languages | Python, TypeScript, JavaScript, SQL, C, Java, Go |
-| AI & data | TensorFlow, Keras, scikit-learn, NumPy, pandas, LangChain |
-| Application engineering | React, Next.js, Node.js, FastAPI, Django, Electron |
-| Databases & infrastructure | PostgreSQL, MongoDB, Supabase, Docker, Git, Linux |
+</td><td width="33%" valign="top">
 
-## GitHub activity
+**02 — Software Systems**
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rubenmartins10&theme=github_dark" alt="GitHub contribution history" />
-</p>
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rubenmartins10&theme=github_dark" alt="Repository languages" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rubenmartins10&theme=github_dark" alt="Commit languages" />
-</p>
+Production SaaS, distributed architecture, APIs and data-driven applications.
 
-## LeetCode & algorithmic problem solving
+</td><td width="33%" valign="top">
 
-[Browse my LeetCode solutions on GitHub](https://github.com/rubenmartins10/LeetCode-Problems).
+**03 — Quantitative Research**
 
-<p align="center">
-  <a href="https://leetcode.com/u/rubenmartins10/">
-    <img src="https://leetcard.jacoblin.cool/rubenmartins10?theme=dark&ext=heatmap&font=Inter" alt="LeetCode statistics and submission activity" />
-  </a>
-</p>
+Studying probability, time series, optimisation and systematic investment research.
 
-## Education & continuous learning
+</td></tr>
+</table>
+
+## 02 / Selected work
+
+<table>
+<tr><td width="50%" valign="top">
+
+### [Audio Genre Classifier](https://github.com/rubenmartins10/savearth-audio-classifier)
+
+![ML](https://img.shields.io/badge/DEEP_LEARNING-172638?style=flat-square&logoColor=61D6C6)
+
+CNN-based audio classification using mel-spectrograms across ten genres.
+
+**95.82% accuracy · 0.958 macro F1** (reported project results)
+
+`Python` `TensorFlow` `Keras`
+
+</td><td width="50%" valign="top">
+
+### [Incorrupt](https://github.com/rubenmartins10/Incorrupt)
+
+![Systems](https://img.shields.io/badge/DISTRIBUTED_SYSTEMS-172638?style=flat-square)
+
+Digital chain-of-custody system with SHA-256 integrity checks, independent audit nodes and quorum-based validation.
+
+`TypeScript` `Node.js` `MongoDB`
+
+</td></tr>
+<tr><td valign="top">
+
+### MeClinic
+
+![Production](https://img.shields.io/badge/PRODUCTION_SaaS-172638?style=flat-square)
+
+Clinical management platform covering scheduling, patient management, barcode inventory, billing and reporting.
+
+`React` `Node.js` `PostgreSQL`
+
+*Private source code.*
+
+</td><td valign="top">
+
+### [LeetCode Solutions](https://github.com/rubenmartins10/LeetCode-Problems)
+
+![Algorithms](https://img.shields.io/badge/ALGORITHMS_&_DSA-172638?style=flat-square)
+
+A collection of algorithmic and SQL solutions, with a focus on problem solving and computational complexity.
+
+[View LeetCode profile](https://leetcode.com/u/rubenmartins10/)
+
+</td></tr>
+</table>
+
+[Personal portfolio repository](https://github.com/rubenmartins10/Website-Portfolio)
+
+## 03 / Technical toolkit
+
+<div align="center">
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=py,ts,js,c,java,go&theme=dark" alt="Python, TypeScript, JavaScript, C, Java, Go" />
+
+**Machine learning & data**
+
+<img src="https://skillicons.dev/icons?i=tensorflow,sklearn,postgres,mongodb,supabase&theme=dark" alt="TensorFlow, scikit-learn, PostgreSQL, MongoDB, Supabase" />
+
+Keras · NumPy · pandas · LangChain · SQL
+
+**Application engineering & infrastructure**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,fastapi,django,electron,docker,git,linux&theme=dark" alt="React, Next.js, Node.js, FastAPI, Django, Electron, Docker, Git, Linux" />
+
+</div>
+
+## 04 / Engineering activity
+
+<div align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rubenmartins10&theme=github_dark" width="100%" alt="GitHub contribution history" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rubenmartins10&theme=github_dark" width="48%" alt="Repository languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rubenmartins10&theme=github_dark" width="48%" alt="Commit languages" />
+</div>
+
+### Algorithmic problem solving
+
+<div align="center">
+<a href="https://leetcode.com/u/rubenmartins10/">
+<img src="https://leetcard.jacoblin.cool/rubenmartins10?theme=dark&amp;ext=heatmap&amp;font=Inter" alt="LeetCode statistics and activity heatmap" />
+</a>
+</div>
+
+## 05 / Education & research direction
 
 **BSc in Computer Engineering** — Universidade Lusófona, Porto, Portugal.
+
+Current learning focus: advanced Python, statistical learning, numerical methods, algorithms and quantitative finance.
 
 <details>
 <summary>Certifications, courses and job simulations</summary>
@@ -79,8 +151,12 @@ I am particularly interested in applied machine learning, efficient inference, s
 
 </details>
 
-## Connect
+---
 
-I welcome conversations about applied machine learning, engineering, research and challenging technical problems.
+<div align="center">
 
-[LinkedIn](https://www.linkedin.com/in/ruben-martins10/) · [Email](mailto:rubendavidsilvamartins@gmail.com)
+**Build thoughtfully. Measure rigorously. Keep learning.**
+
+[LinkedIn](https://www.linkedin.com/in/ruben-martins10/) · [Email](mailto:rubendavidsilvamartins@gmail.com) · [LeetCode](https://leetcode.com/u/rubenmartins10/)
+
+</div>
