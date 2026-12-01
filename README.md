@@ -1,55 +1,64 @@
-# Hi there, I'm Rúben Martins
+# Rúben Martins
 
-Final-year Computer Engineering student based in Porto, with hands-on production experience delivering a full-stack SaaS platform for a real client. Comfortable across the full stack and focused on AI, Machine Learning and scalable software systems.
+**AI Engineer · Software Engineer · Aspiring Quantitative Researcher**
 
-Currently looking for my first professional role as a Junior Software Engineer — ideally in AI/ML or Data Engineering, but genuinely open to strong opportunities in software development.
+Computer Engineering graduate based in Porto, Portugal, with professional experience building production software and machine learning systems. My work spans embedded AI, deep learning, full-stack engineering and scalable application architecture.
 
----
+I am particularly interested in applied machine learning, efficient inference, statistical modelling and computational finance, with a growing focus on quantitative research.
 
-### What I'm working on
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ruben-martins10/)
+[![Email](https://img.shields.io/badge/Email-333333?style=flat-square&logo=gmail&logoColor=white)](mailto:rubendavidsilvamartins@gmail.com)
 
-- **MeClinic** — A full-stack clinical management platform built in partnership with a real dental clinic, currently in production. Covers inventory control via barcode scanning, appointment scheduling, integrated billing, patient management and automated reporting. Built with React, Node.js and PostgreSQL.
-- **Incorrupt** — A tamper-proof digital evidence auditing system using IPFS for decentralized storage, a cryptographic hash chain for immutability and microservices for consensus validation across isolated audit nodes.
-- **Personal Portfolio** — Personal website built with Next.js, TypeScript and Supabase. Currently live with 13+ production deployments.
+## Engineering & research interests
 
----
+- **Applied AI & ML:** audio classification, deep learning, model evaluation and edge inference.
+- **Software engineering:** production SaaS, APIs, distributed systems and database architecture.
+- **Quantitative research:** probability, statistics, time series, optimisation and systematic investment research — areas of ongoing study.
+- **Algorithms:** data structures, problem solving and computational complexity.
 
-### Tech Stack
+## Selected projects
+
+| Project | Description |
+| --- | --- |
+| [Audio Genre Classifier](https://github.com/rubenmartins10/savearth-audio-classifier) | CNN-based audio classification using mel-spectrograms across ten genres. Reported accuracy: 95.82%; macro F1: 0.958. |
+| [Incorrupt](https://github.com/rubenmartins10/Incorrupt) | Distributed digital chain-of-custody system with SHA-256 hashing, independent audit nodes and quorum-based validation. |
+| MeClinic | Production clinical management SaaS covering scheduling, inventory, billing and patient management. Private source code. |
+| [LeetCode Solutions](https://github.com/rubenmartins10/LeetCode-Problems) | Algorithmic and SQL problem-solving practice, synchronised using LeetHub. |
+| [Personal Portfolio](https://github.com/rubenmartins10/Website-Portfolio) | Personal website built with Next.js, TypeScript and Supabase. |
+
+## Technical toolkit
+
+| Domain | Technologies |
+| --- | --- |
+| Languages | Python, TypeScript, JavaScript, SQL, C, Java, Go |
+| AI & data | TensorFlow, Keras, scikit-learn, NumPy, pandas, LangChain |
+| Application engineering | React, Next.js, Node.js, FastAPI, Django, Electron |
+| Databases & infrastructure | PostgreSQL, MongoDB, Supabase, Docker, Git, Linux |
+
+## GitHub activity
 
 <p align="center">
-  <img alt="JavaScript" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg" />
-  <img alt="TypeScript" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg" />
-  <img alt="Python" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" />
-  <img alt="React" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" />
-  <img alt="Next.js" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" />
-  <img alt="Node.js" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" />
-  <img alt="PostgreSQL" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" />
-  <img alt="MongoDB" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" />
-  <img alt="Docker" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" />
-  <img alt="Java" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" />
-  <img alt="Go" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" />
-  <img alt="C" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" />
-  <img alt="HTML" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" />
-  <img alt="CSS" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" />
-  <img alt="Figma" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rubenmartins10&theme=github_dark" alt="GitHub contribution history" />
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rubenmartins10&theme=github_dark" alt="Repository languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rubenmartins10&theme=github_dark" alt="Commit languages" />
 </p>
 
----
+## LeetCode & algorithmic problem solving
 
-### GitHub Stats
+[Browse my LeetCode solutions on GitHub](https://github.com/rubenmartins10/LeetCode-Problems).
 
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rubenmartins10&theme=zenburn" alt="Profile Details" />
-</div>
+<!-- Live LeetCode card: replace LEETCODE_USERNAME with the confirmed public LeetCode username, then uncomment:
+[![LeetCode statistics and 52-week activity](https://leetcard.jacoblin.cool/LEETCODE_USERNAME?theme=dark&ext=heatmap&font=Inter)](https://leetcode.com/u/LEETCODE_USERNAME/)
+-->
 
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rubenmartins10&theme=zenburn" height="170" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rubenmartins10&theme=zenburn" height="170" />
-</div>
+## Education & continuous learning
 
----
+**BSc in Computer Engineering** — Universidade Lusófona, Porto, Portugal.
 
-### Certifications
+<details>
+<summary>Certifications, courses and job simulations</summary>
 
 - BCG Data Science Job Simulation — Forage / BCG X
 - JPMorganChase Software Engineering Job Simulation — Forage
@@ -62,19 +71,14 @@ Currently looking for my first professional role as a Junior Software Engineer �
 - Elements of AI — Nova School of Business & Economics
 - Generative AI — Santander
 - Python (Basic) Certificate — HackerRank
-- Learn SQL Course — CodeAcademy
-- Learn Python 3 - CodeAcademy
+- Learn SQL Course — Codecademy
+- Learn Python 3 - Codecademy
 - Developing LLM Applications with LangChain - DataCamp
 
----
+</details>
 
-### Connect
+## Connect
 
-<p align="center">
-  <a href="mailto:rubendavidsilvamartins@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/ruben-martins10/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-</p>
+I welcome conversations about applied machine learning, engineering, research and challenging technical problems.
+
+[LinkedIn](https://www.linkedin.com/in/ruben-martins10/) · [Email](mailto:rubendavidsilvamartins@gmail.com)
